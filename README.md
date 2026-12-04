@@ -64,48 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Ecomsource.ai provides barcode and product data lookup APIs covering over 1.6 billion items across UPC, EAN, GTIN, ISBN and ASIN. It offers free and paid plans for Amazon sellers, prep centers, 3PLs, catalog teams and developers, delivering product records, Amazon listings, pricing, sales rank and restriction checks via web tools, a Chrome extension, CSV uploads and REST API endpoints.
+Ecomsource.ai is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
 
-**Areas:** Company · Barcode · ProductData · Amazon · API
+**Areas:** Company
 
 ## Ecomsource.ai on APIs.io
 
 Everything profiled for Ecomsource.ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ecomsource-ai/](https://apis.io/providers/ecomsource-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
-
-- [Ecomsource.ai Pricing & Offers API](https://apis.io/apis/ecomsource-ai/ecomsource-ai-pricing-offers-api/) — The Pricing & Offers API from Ecomsource.ai, for pricing & offers.
-- [Ecomsource.ai Product Search API](https://apis.io/apis/ecomsource-ai/ecomsource-ai-product-search-api/) — The Product Search API from Ecomsource.ai, for product search.
-
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### Agentic access (1)
-
-Which operations an agent can call, which act, and which need a human in the loop.
-
-- [Ecomsource.ai Agentic Access](https://apis.io/agentic-access/ecomsource-ai/ecomsource-ai-agentic-access/)
-
-#### JSON Schema (3)
-
-The data models the API reads and writes.
-
-- [OffersResponse](https://apis.io/schemas/ecomsource-ai/ecomsource-ai-offers-response/)
-- [ProductData](https://apis.io/schemas/ecomsource-ai/ecomsource-ai-product-data/)
-- [ProductResponse](https://apis.io/schemas/ecomsource-ai/ecomsource-ai-product-response/)
-
-#### JSON-LD (1)
-
-Linked-data contexts for the provider's vocabulary.
-
-- [Ecomsource Ai Context](https://apis.io/jsonld/ecomsource-ai/ecomsource-ai-context/)
-
-#### Governance rules (1)
-
-Spectral rulesets for the provider's contracts.
-
-- [Ecomsource.ai API Rules](https://apis.io/rules/ecomsource-ai/ecomsource-ai-rules/)
 
 #### Security (1)
 
@@ -119,33 +88,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.ecomsource.ai/)
 - [Documentation](https://www.ecomsource.ai/docs)
-- [Pricing](https://www.ecomsource.ai/pricing)
 
 ## API Evangelist rating
 
-**Kin Score 33.5** — thin · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 2.3** — minimal · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
-| Contract quality | 62.6 |
-| Contract governance | 79.1 |
+| Discoverability | 26.8 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 8.5 |
+| Access clarity | 0.0 |
 
-**Agent readiness 29.2** — agent-ready
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | yes |
-| Agentic Access | unknown |
+| Spec Presence | — |
+| Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | verified |
+| Error Semantics | — |
+| OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -158,14 +126,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 4.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ecomsource-ai/](https://apis.io/providers/ecomsource-ai/).
 
